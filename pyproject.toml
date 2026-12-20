@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-pulse"
+version = "0.1.0"
+description = "Zero-dependency CLI to audit GitHub repositories for description, topics, license, and activity hygiene."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+
+[project.scripts]
+repo-pulse = "repo_pulse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
